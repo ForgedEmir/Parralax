@@ -1,16 +1,22 @@
 <div align="center">
 
+![PARALLAX](assets/hero.png)
+
 # PARALLAX
 
 ### The autonomous reality reconciliation layer
 
-**AI agents can automate digital workflows.**
-**But who verifies the physical world?**
+**AI agents can automate digital workflows.  
+But who verifies the physical world?**
 
 [![Built for Hermes Hackathon](https://img.shields.io/badge/Hermes_×_NVIDIA_×_Stripe-Hackathon_2026-black?style=for-the-badge)](https://nousresearch.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![MCP](https://img.shields.io/badge/MCP-7_tools-8B5CF6?style=for-the-badge)](https://modelcontextprotocol.io)
+[![License: MIT](https://img.shields.io/badge/License-MIT-cc8a3d?style=for-the-badge)](LICENSE)
+
+`#vision-ai` `#reality-reconciliation` `#mcp` `#hermes-agent` `#automation`
+`#warehouse` `#quality-assurance` `#computer-vision` `#deterministic`
 
 </div>
 
@@ -92,6 +98,7 @@ flowchart TD
 ## Demo scenarios
 
 ### Warehouse fulfillment pack-out
+
 A package must contain a red ceramic mug, a USB-C cable, and a warranty card before it ships.
 
 | Evidence | Vision sees | Policy decides |
@@ -101,6 +108,7 @@ A package must contain a red ceramic mug, a USB-C cable, and a warranty card bef
 | Damaged photo | Red mug cracked | HELD — condition mismatch |
 
 ### HVAC field-service closeout
+
 A technician installs a filter but forgets the safety seal and service label.
 
 | Evidence | Vision sees | Policy decides |
@@ -109,6 +117,7 @@ A technician installs a filter but forgets the safety seal and service label.
 | Corrected photo | Filter · Seal · Label | RELEASED — visit closed |
 
 ### Custom reference scenario *(any workflow)*
+
 Take a photo of anything. PARALLAX learns the manifest automatically — no predefined objects, no code. Upload a second photo and it detects any deviation in real time.
 
 ---
@@ -164,7 +173,6 @@ Hermes discovers the 7 MCP tools, drives 4 inspection rounds autonomously, and r
 ## Architecture
 
 ```
-c:\
 ├── server/
 │   ├── index.ts          Express API · SSE broadcast · file upload
 │   ├── engine.ts         Deterministic validation · SHA-256 ledger
@@ -198,6 +206,18 @@ pnpm verify
 ```
 
 Runs type-check · unit tests · MCP smoke test · live vision smoke test.
+
+---
+
+## Contributing
+
+| Resource | Description |
+|---|---|
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Setup, workflow, PR process |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards |
+| [SECURITY.md](SECURITY.md) | Vulnerability reporting |
+| [LICENSE](LICENSE) | MIT — free to use, modify, distribute |
+| [HERMES.md](HERMES.md) | Autonomous operator instructions |
 
 ---
 
